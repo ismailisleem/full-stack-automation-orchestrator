@@ -5,6 +5,10 @@
 [![Reports](https://img.shields.io/badge/reports-automation--core-2EAD33.svg)](https://github.com/ismailisleem/automation-core)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+Runs API, web, and mobile automation as one end-to-end journey, with shared scenario state and one combined report.
+
+![Portfolio dashboard](docs/assets/walkthrough/portfolio-dashboard.png)
+
 Cross-Platform E2E Automation Framework for teams that need one scenario to coordinate API, Web, and Mobile automation without copying framework-specific code into one large repository.
 
 It is the coordination layer for the automation framework family:
